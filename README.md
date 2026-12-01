@@ -87,3 +87,7 @@ account that hides the link on its profile takes no work here.
 
 Entry of trshhhh-dev (Jacob Fahlstrom) to the spec-jq desk round. The entry itself is only DESK.json; leaves are built and submitted on the desk.
 Entry created 2026-12-01 (Europe/Stockholm).
+
+[![make.fun · desk-spec-jq-20261127](https://make.fun/badge/desk-spec-jq-20261127.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![rank](https://make.fun/badge/desk-spec-jq-20261127/trshhhh-dev/makefun-desk-spec-jq-20261201/rank.svg)](https://make.fun/bounty/desk-spec-jq-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
+[![reward](https://make.fun/badge/desk-spec-jq-20261127/trshhhh-dev/makefun-desk-spec-jq-20261201/reward.svg)](https://make.fun/bounty/desk-spec-jq-20261127?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-jq-20261127)
