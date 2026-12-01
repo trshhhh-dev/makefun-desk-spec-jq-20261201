@@ -82,3 +82,8 @@ Linking a GitHub account to your make.fun account is optional: a credited leaf l
 under the contributor's GitHub identity once one is linked, and without it your credit still counts and its leaf waits
 until you link one. A pull request is read only from a GitHub account linked to your make.fun account, and a linked
 account that hides the link on its profile takes no work here.
+
+## Entry notes
+
+Entry of trshhhh-dev (Jacob Fahlstrom) to the spec-jq desk round. The entry itself is only DESK.json; leaves are built and submitted on the desk.
+Entry created 2026-12-01 (Europe/Stockholm).
